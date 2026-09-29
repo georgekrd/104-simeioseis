@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+  <rect width="900" height="450" fill="#ffffff"/>
+  <rect x="219.0" y="85.0" width="569.8" height="220.0" fill="#dfe6ed"/>
+  <rect x="219.0" y="195.0" width="302.7" height="110.0" fill="#f7efee" stroke="#8f2622" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="219.02439024390245" y1="85.0" x2="788.7804878048781" y2="85.0" stroke="#1f2a33" stroke-width="1.4"/>
+  <line x1="219.02439024390245" y1="305.0" x2="788.7804878048781" y2="305.0" stroke="#1f2a33" stroke-width="1.4"/>
+  <line x1="219.02439024390245" y1="85.0" x2="219.02439024390245" y2="305.0" stroke="#1f2a33" stroke-width="1.4"/>
+  <line x1="788.7804878048781" y1="85.0" x2="788.7804878048781" y2="305.0" stroke="#1f2a33" stroke-width="1.4"/>
+  <line x1="130" y1="195.0" x2="858.4" y2="195.0" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="864.00,195.00 857.94,198.50 857.94,191.50" fill="#1f2a33"/>
+  <line x1="432.6829268292683" y1="360" x2="432.6829268292683" y2="29.6" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="432.68,24.00 436.18,30.06 429.18,30.06" fill="#1f2a33"/>
+  <line x1="219.02439024390245" y1="360" x2="219.02439024390245" y2="365" stroke="#1f2a33" stroke-width="1.0"/>
+  <text x="219.02439024390245" y="384" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="middle" fill="#5b6b78"><tspan font-size="16.675" dy="0">−P</tspan><tspan font-size="12.675" dy="4">εξ,max</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="521.7073170731708" y1="360" x2="521.7073170731708" y2="365" stroke="#1f2a33" stroke-width="1.0"/>
+  <text x="521.7073170731708" y="384" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="middle" fill="#5b6b78"><tspan font-size="16.675" dy="0">0,25 P</tspan><tspan font-size="12.675" dy="4">εισ,max</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="788.7804878048781" y1="360" x2="788.7804878048781" y2="365" stroke="#1f2a33" stroke-width="1.0"/>
+  <text x="788.7804878048781" y="384" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="middle" fill="#5b6b78"><tspan font-size="16.675" dy="0">P</tspan><tspan font-size="12.675" dy="4">εισ,max</tspan><tspan dy="-4"> </tspan></text>
+  <text x="122" y="90.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="end" fill="#5b6b78"><tspan font-size="16.675" dy="0">+0,48 P</tspan><tspan font-size="12.675" dy="4">max</tspan><tspan dy="-4"> </tspan></text>
+  <text x="122" y="310.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="end" fill="#5b6b78"><tspan font-size="16.675" dy="0">−0,48 P</tspan><tspan font-size="12.675" dy="4">max</tspan><tspan dy="-4"> </tspan></text>
+  <text x="122" y="200.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78">0</text>
+  <text x="860" y="221.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="end" fill="#5b6b78" font-style="italic"><tspan font-size="16.675" dy="0">P</tspan><tspan font-size="12.675" dy="4">TD</tspan><tspan dy="-4"> </tspan></text>
+  <text x="442.6829268292683" y="34" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="start" fill="#5b6b78" font-style="italic"><tspan font-size="16.675" dy="0">Q</tspan><tspan font-size="12.675" dy="4">TD</tspan><tspan dy="-4"> </tspan></text>
+  <text x="824.3902439024391" y="185.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">εισαγωγή</text>
+  <text x="176.2926829268293" y="185.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">εξαγωγή</text>
+  <text x="176.2926829268293" y="52.916666666666686" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">απορρόφηση</text>
+  <text x="176.2926829268293" y="332.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">έγχυση</text>
+  <text x="667.7073170731708" y="126.25" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33" font-style="italic">επιτρεπτό εύρος</text>
+  <text x="368.5853658536586" y="272.9166666666667" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#8f2622" font-style="italic">χωρίς εξαγωγή</text>
+  <text x="368.5853658536586" y="290.9166666666667" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#8f2622" font-style="italic">άεργης ισχύος</text>
+  <line x1="469.4146341463415" y1="227.95833333333334" x2="481.4146341463415" y2="239.95833333333334" stroke="#8f2622" stroke-width="2.2"/>
+  <line x1="469.4146341463415" y1="239.95833333333334" x2="481.4146341463415" y2="227.95833333333334" stroke="#8f2622" stroke-width="2.2"/>
+  <line x1="475.4146341463415" y1="224.95833333333334" x2="475.4146341463415" y2="194.34166666666667" stroke="#1f2a33" stroke-width="1.4"/>
+  <polygon points="475.41,189.54 478.41,194.74 472.41,194.74" fill="#1f2a33"/>
+  <circle cx="475.4" cy="183.5" r="4.5" fill="#1f2a33"/>
+  <line x1="484.4146341463415" y1="233.95833333333334" x2="546.1951219512196" y2="233.95833333333334" stroke="#8f2622" stroke-width="0.9"/>
+  <text x="550.1951219512196" y="238.95833333333334" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#8f2622" font-style="italic">μικρό φορτίο, καλώδια</text>
+  <text x="487.4146341463415" y="175.54166666666666" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#1f2a33" font-style="italic">με αντιστάθμιση</text>
+  <text x="130" y="422" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="start" fill="#5b6b78" font-style="italic"><tspan font-size="16.675" dy="0">P</tspan><tspan font-size="12.675" dy="4">max</tspan><tspan font-size="16.675" dy="-4">: η μεγαλύτερη από τις μέγιστες ικανότητες εισαγωγής και εξαγωγής ενεργής ισχύος</tspan></text>
+</svg>

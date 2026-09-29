@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <rect width="900" height="300" fill="#ffffff"/>
+  <line x1="150" y1="54" x2="150" y2="106" stroke="#1f2a33" stroke-width="4.5"/>
+  <text x="138" y="76" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">ζυγός ΜΤ</text>
+  <text x="138" y="98" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78" font-style="italic">20 kV</text>
+  <line x1="150" y1="74" x2="586" y2="74" stroke="#1f2a33" stroke-width="2.0"/>
+  <line x1="150" y1="86" x2="586" y2="86" stroke="#1f2a33" stroke-width="2.0"/>
+  <polyline points="586.00,74.00 600.00,80.00 586.00,86.00" fill="none" stroke="#1f2a33" stroke-width="2.0"/>
+  <text x="375.0" y="64" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">διπλή γραμμή 95 ACSR, 25 km</text>
+  <circle cx="600" cy="80" r="5" fill="#1f2a33"/>
+  <line x1="600" y1="80" x2="650" y2="80" stroke="#1f2a33" stroke-width="1.6"/>
+  <rect x="650" y="50" width="230" height="60" rx="4" fill="#f7efee" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="765.0" y="77.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">φωτοβολταϊκός σταθμός</text>
+  <text x="765.0" y="96.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">15 MW, μετατροπέας 16,5 MVA</text>
+  <line x1="600" y1="80" x2="600" y2="102" stroke="#8f2622" stroke-width="1.2"/>
+  <polygon points="600,102 607,114 593,114" fill="#8f2622"/>
+  <text x="612" y="115" font-family="Libertinus Serif, Times New Roman, serif" font-size="17.4" font-weight="normal" text-anchor="start" fill="#8f2622">V</text>
+  <text x="765" y="134" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#8f2622" font-style="italic">τοπικός έλεγχος Q(V)</text>
+  <line x1="150" y1="188" x2="150" y2="240" stroke="#1f2a33" stroke-width="4.5"/>
+  <text x="138" y="210" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">ζυγός ΜΤ</text>
+  <text x="138" y="232" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78" font-style="italic">20 kV</text>
+  <line x1="150" y1="214" x2="600" y2="214" stroke="#1f2a33" stroke-width="2.0"/>
+  <text x="375.0" y="198" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">γραμμή 95 ACSR, 25 km</text>
+  <circle cx="600" cy="214" r="5" fill="#1f2a33"/>
+  <line x1="600" y1="214" x2="650" y2="214" stroke="#1f2a33" stroke-width="1.6"/>
+  <rect x="650" y="184" width="230" height="60" rx="4" fill="#f7efee" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="765.0" y="211.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">φωτοβολταϊκός σταθμός</text>
+  <text x="765.0" y="230.0" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">12 MW, μετατροπέας 13,2 MVA</text>
+  <line x1="600" y1="214" x2="600" y2="236" stroke="#8f2622" stroke-width="1.2"/>
+  <polygon points="600,236 607,248 593,248" fill="#8f2622"/>
+  <text x="612" y="249" font-family="Libertinus Serif, Times New Roman, serif" font-size="17.4" font-weight="normal" text-anchor="start" fill="#8f2622">V</text>
+  <text x="765" y="268" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#8f2622" font-style="italic">τοπικός έλεγχος P(V), με ή χωρίς Q(V)</text>
+</svg>

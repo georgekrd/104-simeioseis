@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <rect width="900" height="420" fill="#ffffff"/>
+  <text x="140" y="20" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">ΜΤ</text>
+  <line x1="140" y1="27" x2="140" y2="45" stroke="#1f2a33" stroke-width="1.4"/>
+  <circle cx="140.00" cy="59.22" r="14.52" fill="none" stroke="#1f2a33" stroke-width="1.5"/>
+  <circle cx="140.00" cy="80.78" r="14.52" fill="none" stroke="#1f2a33" stroke-width="1.5"/>
+  <line x1="140" y1="95" x2="140" y2="112" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="168" y="66" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#1f2a33">Μ/Σ 20/0,4 kV, 400 kVA</text>
+  <text x="168" y="90" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="start" fill="#5b6b78" font-style="italic"><tspan font-size="16.675" dy="0">u</tspan><tspan font-size="12.675" dy="4">k</tspan><tspan font-size="16.675" dy="-4"> = 4 %</tspan></text>
+  <line x1="120" y1="112" x2="200" y2="112" stroke="#1f2a33" stroke-width="4.5"/>
+  <text x="110" y="118" font-family="Libertinus Serif, Times New Roman, serif" font-size="17.4" font-weight="normal" text-anchor="end" fill="#1f2a33">πίνακας ΧΤ</text>
+  <text x="110" y="140" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78" font-style="italic">(κόμβος 0)</text>
+  <line x1="185" y1="112" x2="185" y2="127" stroke="#8f2622" stroke-width="1.2"/>
+  <polygon points="185,127 192,139 178,139" fill="#8f2622"/>
+  <text x="198" y="140" font-family="Libertinus Serif, Times New Roman, serif" font-size="17.4" text-anchor="start" fill="#8f2622"><tspan font-size="17.4" dy="0">V</tspan><tspan font-size="13.399999999999999" dy="4">a</tspan><tspan font-size="17.4" dy="-4">, V</tspan><tspan font-size="13.399999999999999" dy="4">b</tspan><tspan font-size="17.4" dy="-4">, V</tspan><tspan font-size="13.399999999999999" dy="4">c</tspan><tspan dy="-4"> </tspan></text>
+  <polyline points="140.00,112.00 140.00,232.00 214.00,232.00" fill="none" stroke="#1f2a33" stroke-width="2.4"/>
+  <circle cx="140" cy="180" r="6" fill="#8f2622"/>
+  <text x="128" y="186" font-family="Libertinus Serif, Times New Roman, serif" font-size="17.4" font-weight="normal" text-anchor="end" fill="#8f2622">P, Q</text>
+  <line x1="242" y1="232" x2="302" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="330" y1="232" x2="390" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="418" y1="232" x2="478" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="506" y1="232" x2="566" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="594" y1="232" x2="654" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="682" y1="232" x2="742" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <line x1="770" y1="232" x2="830" y2="232" stroke="#1f2a33" stroke-width="2.4"/>
+  <text x="184.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="272.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="360.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="448.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="536.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="624.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="712.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <text x="800.0" y="222" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78" font-style="italic">50 m</text>
+  <line x1="228" y1="218" x2="228" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="211" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="228" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="191" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="198,175 205,187 191,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="228" y1="246" x2="228" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="211" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="228" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">b</text>
+  <rect x="191" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="198,295 205,307 191,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="316" y1="218" x2="316" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="299" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="316" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">c</text>
+  <rect x="279" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="286,175 293,187 279,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="316" y1="246" x2="316" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="299" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="316" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="279" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="286,295 293,307 279,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="337.0,298.0 355.0,298.0 360.0,286.0 342.0,286.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="343.0" y1="298" x2="348.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="349.0" y1="298" x2="354.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="339.5" y1="292.0" x2="357.5" y2="292.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="404" y1="218" x2="404" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="387" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="404" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">b</text>
+  <rect x="367" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="374,175 381,187 367,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="404" y1="246" x2="404" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="387" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="404" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="367" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="374,295 381,307 367,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="425.0,298.0 443.0,298.0 448.0,286.0 430.0,286.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="431.0" y1="298" x2="436.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="437.0" y1="298" x2="442.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="427.5" y1="292.0" x2="445.5" y2="292.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="492" y1="218" x2="492" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="475" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="492" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">c</text>
+  <rect x="455" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="462,175 469,187 455,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="513.0,178.0 531.0,178.0 536.0,166.0 518.0,166.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="519.0" y1="178" x2="524.0" y2="166" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="525.0" y1="178" x2="530.0" y2="166" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="515.5" y1="172.0" x2="533.5" y2="172.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="492" y1="246" x2="492" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="475" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="492" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">abc</text>
+  <rect x="455" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="462,295 469,307 455,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="580" y1="218" x2="580" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="563" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="580" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="543" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="550,175 557,187 543,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="601.0,178.0 619.0,178.0 624.0,166.0 606.0,166.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="607.0" y1="178" x2="612.0" y2="166" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="613.0" y1="178" x2="618.0" y2="166" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="603.5" y1="172.0" x2="621.5" y2="172.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="580" y1="246" x2="580" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="563" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="580" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">b</text>
+  <rect x="543" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="550,295 557,307 543,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="668" y1="218" x2="668" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="651" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="668" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">c</text>
+  <rect x="631" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="638,175 645,187 631,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="668" y1="246" x2="668" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="651" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="668" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="631" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="638,295 645,307 631,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="689.0,298.0 707.0,298.0 712.0,286.0 694.0,286.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="695.0" y1="298" x2="700.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="701.0" y1="298" x2="706.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="691.5" y1="292.0" x2="709.5" y2="292.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="756" y1="218" x2="756" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="739" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="756" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">b</text>
+  <rect x="719" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="726,175 733,187 719,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="756" y1="246" x2="756" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="739" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="756" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="719" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="726,295 733,307 719,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="777.0,298.0 795.0,298.0 800.0,286.0 782.0,286.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="783.0" y1="298" x2="788.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="789.0" y1="298" x2="794.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="779.5" y1="292.0" x2="797.5" y2="292.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="844" y1="218" x2="844" y2="183" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="827" y="161" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="844" y="177.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">c</text>
+  <rect x="807" y="157" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="814,175 821,187 807,187" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <line x1="844" y1="246" x2="844" y2="281" stroke="#1f2a33" stroke-width="1.4"/>
+  <rect x="827" y="281" width="34" height="22" fill="#ffffff" stroke="#1f2a33" stroke-width="1.3"/>
+  <text x="844" y="297.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">a</text>
+  <rect x="807" y="277" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="814,295 821,307 807,307" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <polygon points="865.0,298.0 883.0,298.0 888.0,286.0 870.0,286.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="871.0" y1="298" x2="876.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="877.0" y1="298" x2="882.0" y2="286" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="867.5" y1="292.0" x2="885.5" y2="292.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="218.06" y1="241.94" x2="209" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="197" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="193" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">c</text>
+  <line x1="306.06" y1="241.94" x2="297" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="285" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="281" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">b</text>
+  <line x1="394.06" y1="241.94" x2="385" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="373" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="369" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">c</text>
+  <line x1="570.06" y1="241.94" x2="561" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="549" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="545" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">c</text>
+  <line x1="658.06" y1="241.94" x2="649" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="637" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="633" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">b</text>
+  <line x1="746.06" y1="241.94" x2="737" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="725" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="721" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">c</text>
+  <line x1="834.06" y1="241.94" x2="825" y2="251" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="813" y="249" width="14" height="14" fill="#1f2a33"/>
+  <text x="809" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#1f2a33">b</text>
+  <circle cx="228" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="228" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">1</text>
+  <circle cx="316" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="316" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">2</text>
+  <circle cx="404" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="404" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">3</text>
+  <circle cx="492" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="492" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">4</text>
+  <circle cx="580" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="580" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">5</text>
+  <circle cx="668" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="668" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">6</text>
+  <circle cx="756" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="756" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">7</text>
+  <circle cx="844" cy="232" r="14" fill="#ffffff" stroke="#1f2a33" stroke-width="1.4"/>
+  <text x="844" y="237.5" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#1f2a33">8</text>
+  <text x="888" y="40" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78" font-style="italic">a, b, c, abc: φάση σύνδεσης</text>
+  <polygon points="48,333 55,345 41,345" fill="#8f2622"/>
+  <text x="64" y="345" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">τάσεις φάσεων στον πίνακα ΧΤ (0,2 %)</text>
+  <circle cx="48" cy="368" r="6" fill="#8f2622"/>
+  <text x="64" y="373" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">ροή P, Q ανά φάση στην αναχώρηση (1 %)</text>
+  <rect x="41" y="389" width="14" height="14" fill="#1f2a33"/>
+  <text x="64" y="401" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">εικονική μέτρηση μηδενικής έγχυσης</text>
+  <rect x="493" y="333" width="14" height="14" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <text x="516" y="345" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">P, Q έξυπνου μετρητή (1 %)</text>
+  <polygon points="500,361 507,373 493,373" fill="#f7efee" stroke="#8f2622" stroke-width="1.5"/>
+  <text x="516" y="373" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">τάση έξυπνου μετρητή (0,5 %)</text>
+  <polygon points="489.0,402.0 507.0,402.0 512.0,390.0 494.0,390.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="495.0" y1="402" x2="500.0" y2="390" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="501.0" y1="402" x2="506.0" y2="390" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="491.5" y1="396.0" x2="509.5" y2="396.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <text x="516" y="401" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78" font-style="italic">φωτοβολταϊκό 5 kW (3 kW στον κόμβο 4)</text>
+</svg>

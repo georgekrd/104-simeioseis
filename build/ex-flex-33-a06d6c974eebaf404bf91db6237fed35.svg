@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+  <rect width="900" height="470" fill="#ffffff"/>
+  <line x1="40" y1="166" x2="40" y2="214" stroke="#1f2a33" stroke-width="4.5"/>
+  <line x1="40" y1="190" x2="101" y2="190" stroke="#1f2a33" stroke-width="1.8"/>
+  <circle cx="114.20" cy="190.00" r="13.20" fill="none" stroke="#1f2a33" stroke-width="1.5"/>
+  <circle cx="133.80" cy="190.00" r="13.20" fill="none" stroke="#1f2a33" stroke-width="1.5"/>
+  <line x1="144" y1="190" x2="180" y2="190" stroke="#1f2a33" stroke-width="1.8"/>
+  <circle cx="70" cy="190" r="4.5" fill="#8f2622"/>
+  <text x="36" y="156" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#8f2622" font-style="italic">σημείο σύνδεσης</text>
+  <text x="50" y="220" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" text-anchor="start" fill="#8f2622"><tspan font-size="16.675" dy="0">P</tspan><tspan font-size="12.675" dy="4">TD</tspan><tspan font-size="16.675" dy="-4">, Q</tspan><tspan font-size="12.675" dy="4">TD</tspan><tspan dy="-4"> </tspan></text>
+  <line x1="180" y1="190" x2="220" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="220" y1="190" x2="260" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="260" y1="190" x2="300" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="300" y1="190" x2="340" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="340" y1="190" x2="380" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="380" y1="190" x2="420" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="420" y1="190" x2="460" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="460" y1="190" x2="500" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="500" y1="190" x2="540" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="540" y1="190" x2="580" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="580" y1="190" x2="620" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="620" y1="190" x2="660" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="660" y1="190" x2="700" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="700" y1="190" x2="740" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="740" y1="190" x2="780" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="780" y1="190" x2="820" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="820" y1="190" x2="860" y2="190" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="220" y1="190" x2="220" y2="110" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="220" y1="110" x2="260" y2="110" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="260" y1="110" x2="300" y2="110" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="300" y1="110" x2="340" y2="110" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="260" y1="190" x2="260" y2="270" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="260" y1="270" x2="300" y2="270" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="300" y1="270" x2="340" y2="270" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="380" y1="190" x2="380" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="380" y1="350" x2="420" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="420" y1="350" x2="460" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="460" y1="350" x2="500" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="500" y1="350" x2="540" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="540" y1="350" x2="580" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="580" y1="350" x2="620" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="620" y1="350" x2="660" y2="350" stroke="#1f2a33" stroke-width="1.6"/>
+  <circle cx="180" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="174" y="206" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="end" fill="#5b6b78">1</text>
+  <circle cx="220" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="225" y="182" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">2</text>
+  <circle cx="260" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="266" y="205" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">3</text>
+  <circle cx="300" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="300" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">4</text>
+  <circle cx="340" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="340" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">5</text>
+  <circle cx="380" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="386" y="205" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">6</text>
+  <circle cx="420" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="420" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">7</text>
+  <circle cx="460" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="460" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">8</text>
+  <circle cx="500" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="500" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">9</text>
+  <circle cx="540" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="540" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">10</text>
+  <circle cx="580" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="580" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">11</text>
+  <circle cx="620" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="620" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">12</text>
+  <circle cx="660" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="660" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">13</text>
+  <circle cx="700" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="700" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">14</text>
+  <circle cx="740" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="740" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">15</text>
+  <circle cx="780" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="780" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">16</text>
+  <circle cx="820" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="820" y="181" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">17</text>
+  <circle cx="860" cy="190" r="3.8" fill="#1f2a33"/>
+  <text x="868" y="195" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">18</text>
+  <circle cx="220" cy="110" r="3.8" fill="#1f2a33"/>
+  <text x="220" y="101" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">19</text>
+  <circle cx="260" cy="110" r="3.8" fill="#1f2a33"/>
+  <text x="260" y="101" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">20</text>
+  <circle cx="300" cy="110" r="3.8" fill="#1f2a33"/>
+  <text x="300" y="101" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">21</text>
+  <circle cx="340" cy="110" r="3.8" fill="#1f2a33"/>
+  <text x="348" y="115" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">22</text>
+  <circle cx="260" cy="270" r="3.8" fill="#1f2a33"/>
+  <text x="260" y="288" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">23</text>
+  <circle cx="300" cy="270" r="3.8" fill="#1f2a33"/>
+  <text x="300" y="261" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">24</text>
+  <circle cx="340" cy="270" r="3.8" fill="#1f2a33"/>
+  <text x="348" y="275" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">25</text>
+  <circle cx="380" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="380" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">26</text>
+  <circle cx="420" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="420" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">27</text>
+  <circle cx="460" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="460" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">28</text>
+  <circle cx="500" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="500" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">29</text>
+  <circle cx="540" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="540" y="341" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">30</text>
+  <circle cx="580" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="580" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">31</text>
+  <circle cx="620" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="620" y="368" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#5b6b78">32</text>
+  <circle cx="660" cy="350" r="3.8" fill="#1f2a33"/>
+  <text x="668" y="355" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#5b6b78">33</text>
+  <line x1="860" y1="186" x2="860" y2="168" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="849.0,168.0 867.0,168.0 872.0,156.0 854.0,156.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="855.0" y1="168" x2="860.0" y2="156" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="861.0" y1="168" x2="866.0" y2="156" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="851.5" y1="162.0" x2="869.5" y2="162.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="340" y1="106" x2="340" y2="88" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="329.0,88.0 347.0,88.0 352.0,76.0 334.0,76.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="335.0" y1="88" x2="340.0" y2="76" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="341.0" y1="88" x2="346.0" y2="76" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="331.5" y1="82.0" x2="349.5" y2="82.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="340" y1="266" x2="340" y2="248" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="329.0,248.0 347.0,248.0 352.0,236.0 334.0,236.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="335.0" y1="248" x2="340.0" y2="236" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="341.0" y1="248" x2="346.0" y2="236" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="331.5" y1="242.0" x2="349.5" y2="242.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="660" y1="346" x2="660" y2="328" stroke="#1f2a33" stroke-width="1.2"/>
+  <polygon points="649.0,328.0 667.0,328.0 672.0,316.0 654.0,316.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="655.0" y1="328" x2="660.0" y2="316" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="661.0" y1="328" x2="666.0" y2="316" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="651.5" y1="322.0" x2="669.5" y2="322.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="540" y1="354" x2="540" y2="371" stroke="#1f2a33" stroke-width="1.2"/>
+  <rect x="528" y="371" width="24" height="18" rx="2" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="536" y1="375" x2="536" y2="385" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="541" y1="377" x2="541" y2="383" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="546" y1="375" x2="546" y2="385" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="300" y1="274" x2="300.0" y2="293.2" stroke="#8f2622" stroke-width="1.6"/>
+  <polygon points="300.00,298.00 297.00,292.80 303.00,292.80" fill="#8f2622"/>
+  <line x1="340" y1="274" x2="340.0" y2="293.2" stroke="#8f2622" stroke-width="1.6"/>
+  <polygon points="340.00,298.00 337.00,292.80 343.00,292.80" fill="#8f2622"/>
+  <line x1="184" y1="190" x2="216" y2="190" stroke="#8f2622" stroke-width="3.2"/>
+  <text x="200.0" y="224" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="middle" fill="#8f2622" font-style="italic">4,5 MVA</text>
+  <polygon points="40.0,454.0 58.0,454.0 63.0,442.0 45.0,442.0" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="46.0" y1="454" x2="51.0" y2="442" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="52.0" y1="454" x2="57.0" y2="442" stroke="#1f2a33" stroke-width="0.8"/>
+  <line x1="42.5" y1="448.0" x2="60.5" y2="448.0" stroke="#1f2a33" stroke-width="0.8"/>
+  <text x="72" y="452" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#1f2a33">φωτοβολταϊκός σταθμός 1 MW, 1,1 MVA</text>
+  <rect x="372" y="439" width="24" height="18" rx="2" fill="#eef2f6" stroke="#1f2a33" stroke-width="1.2"/>
+  <line x1="380" y1="443" x2="380" y2="453" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="385" y1="445" x2="385" y2="451" stroke="#1f2a33" stroke-width="1.6"/>
+  <line x1="390" y1="443" x2="390" y2="453" stroke="#1f2a33" stroke-width="1.6"/>
+  <text x="404" y="452" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#1f2a33">αποθήκευση 0,8 MW</text>
+  <line x1="560" y1="436" x2="560.0" y2="451.2" stroke="#8f2622" stroke-width="1.6"/>
+  <polygon points="560.00,456.00 557.00,450.80 563.00,450.80" fill="#8f2622"/>
+  <text x="572" y="452" font-family="Libertinus Serif, Times New Roman, serif" font-size="16.675" font-weight="normal" text-anchor="start" fill="#1f2a33">ευέλικτο φορτίο (μείωση ≤ 40 %)</text>
+</svg>
